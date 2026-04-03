@@ -239,7 +239,8 @@
       "LSM-tree",
       "compaction"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-04-03"
   },
   {
     "id": "fast23-kvrangedb",
