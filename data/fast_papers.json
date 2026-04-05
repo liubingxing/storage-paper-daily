@@ -12,7 +12,8 @@
       "LSM-tree",
       "hybrid storage"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-04-05"
   },
   {
     "id": "fast25-baleen",
