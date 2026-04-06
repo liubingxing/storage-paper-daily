@@ -88,7 +88,8 @@
       "metadata",
       "scalability"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-04-06"
   },
   {
     "id": "fast24-fifo-queues",
