@@ -178,7 +178,8 @@
       "computational storage",
       "OLAP"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-04-09"
   },
   {
     "id": "fast23-gl-cache",
