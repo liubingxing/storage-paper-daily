@@ -27,7 +27,8 @@
       "flash",
       "machine learning"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-04-15"
   },
   {
     "id": "fast24-bpftree",
