@@ -148,7 +148,8 @@
       "SSD",
       "memory wall"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-04-20"
   },
   {
     "id": "fast23-tesseract",
