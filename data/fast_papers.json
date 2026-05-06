@@ -118,7 +118,8 @@
       "file system",
       "scalability"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-05-06"
   },
   {
     "id": "fast23-raidshield",
