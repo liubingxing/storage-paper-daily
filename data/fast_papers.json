@@ -163,7 +163,8 @@
       "replication",
       "file system"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-05-27"
   },
   {
     "id": "fast23-polardb",
