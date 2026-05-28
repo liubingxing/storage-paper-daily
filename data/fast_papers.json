@@ -73,7 +73,8 @@
       "index structure",
       "RDMA"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-05-28"
   },
   {
     "id": "fast24-cfs",
