@@ -103,7 +103,8 @@
       "eviction policy",
       "FIFO"
     ],
-    "picked": false
+    "picked": true,
+    "picked_date": "2026-07-13"
   },
   {
     "id": "fast24-odinfs",
